@@ -4,12 +4,12 @@ Türkçe YouTube gündem videoları için konu bulma ve metin yazma aracı. Tek 
 
 ## Ne yapar
 
-- **Bana konu bul:** son 7 günün gündemini tarar, 6 konuyu 25 üzerinden puanlar.
+- **Bana konu bul:** web'de piyasa analizi yapar, 20 fikirden 6'sını seçer, başlıkları üç yaş grubu gözüyle oylar ve 100 üzerinden puanlar.
 - **Araştır ve yaz:** konuyu web'de araştırır, seçilen iskelete göre uzun video ya da Shorts metni yazar.
 - **Denetle:** metni 9 maddeye göre okur, eksikleri düzeltir.
 - **Seslendirme metnini kopyala:** başlıkları ve kesme işaretlerini çıkarır.
 
-- **İçerik serisi:** "Gündem" ve "Ünlülere ne oldu" için ayrı iskelet, araştırma ve denetim kuralları vardır.
+- **İçerik serisi:** "Gündem", "Ünlülere ne oldu" ve "Unutulan olaylar" için ayrı iskelet, araştırma ve denetim kuralları vardır.
 - **Yarım kalırsa:** araştırma ve bulunan konular saklanır, araştırmadan devam edilir.
 
 ## Nasıl kullanılır
